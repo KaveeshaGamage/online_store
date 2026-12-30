@@ -1,0 +1,22 @@
+
+
+/* Navbar Styling */
+.navbar {
+    background: linear-gradient(to right, #6a1b9a, #2196f3); /* Gradient from purple to blue */
+    margin-bottom: 20px;
+    border-radius: 0 0 10px 10px;
+}
+
+.navbar .navbar-brand {
+    font-weight: bold;
+    color: #fff !important;
+}
+
+.navbar .nav-link {
+    color: #fff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #ffd700 !important; /* Yellow color on hover */
+}
+

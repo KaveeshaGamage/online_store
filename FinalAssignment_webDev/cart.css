@@ -1,0 +1,125 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: url('bg pic/images1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column; /* Stack content vertically */
+    height: 100vh;
+}
+
+/* Header Styling */
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2em;
+    color: #000000;
+}
+
+/* Cart item container */
+.cart-item {
+    background-color: rgba(255, 255, 255, 0.85); /* Slightly transparent white for better readability */
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+/* Hover effect on cart item */
+.cart-item:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Cart item product name */
+.cart-item h3 {
+    font-size: 1.5em;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+/* Cart item description */
+.cart-item p {
+    font-size: 1em;
+    color: #555;
+}
+
+/* Price styling */
+.cart-item .price {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #28a745;
+    margin-top: 10px;
+}
+
+/* Buttons */
+button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover effect on buttons */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Remove button */
+button[type="submit"] {
+    background-color: #dc3545;
+    margin-right: 10px;
+}
+
+/* Hover effect on remove button */
+button[type="submit"]:hover {
+    background-color: #c82333;
+}
+
+/* Payment button */
+button[type="payment"] {
+    background-color: #28a745;
+}
+
+/* Hover effect on payment button */
+button[type="payment"]:hover {
+    background-color: #218838;
+}
+
+/* Empty cart message */
+p {
+    font-size: 1.2em;
+    text-align: center;
+    color: #555;
+}
+
+/* Responsive layout for small screens */
+@media (max-width: 768px) {
+    .cart-item {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+/* Add a fixed size for product images in the cart */
+.cart-item img {
+    max-width: 200px;
+    max-height: 200px;
+    object-fit: cover; /* Maintain aspect ratio without stretching */
+    border-radius: 8px;
+}
